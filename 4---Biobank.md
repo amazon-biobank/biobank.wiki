@@ -12,6 +12,6 @@ Finally, includes the hyperledger Explorer module, so that the blockchain transa
 2. Application request "execute contract" to biobank channel
 3. Biobank channel creates a buying operation, with all the parameters of the DNA Smart Contract
 4. Application request "transfer operation biocoins" to the currency channel, providing the buying operation ID
-5. Currency channel query the buying operation, in the biobank channel. Transfer the user's biocoins. Creates a operation payment object, as a payment receipt. This payment receipt has the same id as buying operation.
+5. Currency channel query the buying operation, in the biobank channel. Transfer the user's biocoins. Creates an operation payment object, as a payment receipt. This payment receipt has the same id as buying operation.
 6. Application request "execute operation" to biobank channel, providing the operation ID
 7. Biobank channel query the payment receipt in currency channel. If successful, add the user in the DNA's owner list. 
