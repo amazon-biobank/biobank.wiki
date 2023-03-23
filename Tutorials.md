@@ -101,7 +101,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 <img src="https://user-images.githubusercontent.com/28439483/227328204-bccec4bd-030b-4247-b5fb-faac5b007d90.jpg" alt="Operation receipt screen" width="600"/>
 </p>
 <p align = "center">
-    Figure 8: Details about the buying operation. Value that were transferred, destination userID, and DNA data ID
+    Figure 8: Details about the buying operation. Value that were transferred, destination userID, and DNA dataID
 </p>
 
 7. On the operation receipt, click on the hyperlink with DNA id. Alternatively, go to "list data" and click on the data you've just bought.
