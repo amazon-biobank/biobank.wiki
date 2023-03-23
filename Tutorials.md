@@ -87,7 +87,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 5. Click "buy" in the confirmation screen. (Figure 7)
 
 <p align = "center">
-<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227327950-86fe2803-9ce0-4a7c-8fb4-4a8eb11641d7.png" alt="Buying raw DNA " width="600"/>
+<img src="https://user-images.githubusercontent.com/28439483/227327950-86fe2803-9ce0-4a7c-8fb4-4a8eb11641d7.png" alt="Buying raw DNA " width="600"/>
 </p>
 <p align = "center">
     Figure 7: Buying raw DNA data - confirmation screen
