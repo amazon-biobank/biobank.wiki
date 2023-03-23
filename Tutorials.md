@@ -104,8 +104,8 @@ Now, this genetic data and the associated metadata are registered on the blockch
     Figure 8: Details about the buying operation. Value that were transferred, destination userID, and DNA dataID
 </p>
 
-7. On the operation receipt, click on the hyperlink with DNA id. Alternatively, go to "list data" and click on the data you've just bought.
-8. Note that on the "owner list", your userId have been included (Figure 9)
+7. On the operation receipt, click on the link with DNA ID
+8. In the DNA data detail page, note that your userID have been included on the "owner list" (Figure 9)
 
 
 <p align = "center">
@@ -117,15 +117,16 @@ Now, this genetic data and the associated metadata are registered on the blockch
 
 
 
-9. Click on "See decryption key". Since you are one of the DNA data owners, you have access to it. (Figure 10)
+9. Click on "See decryption key". Since you are one of the DNA data owners, you can access it now. (Figure 10)
 
 <p align = "center">
-<img src="https://user-images.githubusercontent.com/28439483/227328876-64d1a3f4-b053-437a-9dce-8899b05613b4.png" alt="DNA data decryption key" width="600"/>
+<img src="https://user-images.githubusercontent.com/28439483/227333119-648aeab7-5a15-4a2c-ad40-8e794ae5a475.png" alt="DNA data decryption key" width="600"/>
 </p>
 <p align = "center">
     Figure 10: DNA data decryption key
 </p>
 
+You will use this decryption key to decrypt the DNA data in Torrente application
 
 
 
