@@ -64,7 +64,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 2. Before buying the data, note that you cannot access the data encryption key. Go to "list data", select the data you want to buy, and click in "see decryption key". You must get an error message. (Figure 5)
 
 <p align = "center">
-<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227327497-e9ff7407-8ec8-44b7-adcf-90e50e27638c.png" alt="Accessing decryption key: denied" width="600"/>
+<img src="https://user-images.githubusercontent.com/28439483/227327497-e9ff7407-8ec8-44b7-adcf-90e50e27638c.png" alt="Accessing decryption key: denied" width="600"/>
 </p>
 <p align = "center">
     Figure 5: Denied attempt to access data decryption key 
@@ -75,7 +75,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 2. Now, let's buy a data. On home page, click on "buy data". Then, select the DNA data you want buy. (Figure 6)
 
 <p align = "center">
-<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227327736-67bbf297-935d-45c3-a500-05ff75a13cd2.png" alt="Create a smart contract page" width="600"/>
+<img src="https://user-images.githubusercontent.com/28439483/227327736-67bbf297-935d-45c3-a500-05ff75a13cd2.png" alt="Create a smart contract page" width="600"/>
 </p>
 <p align = "center">
     Figure 6: List of DNA available for purchase 
@@ -98,7 +98,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 6. After the payment, you will see the "operation receipt", with your userID, the value in biocoins that were transferred, and the destination address. (Figure 8)
 
 <p align = "center">
-<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227328204-bccec4bd-030b-4247-b5fb-faac5b007d90.jpg" alt="Operation receipt screen" width="600"/>
+<img src="https://user-images.githubusercontent.com/28439483/227328204-bccec4bd-030b-4247-b5fb-faac5b007d90.jpg" alt="Operation receipt screen" width="600"/>
 </p>
 <p align = "center">
     Figure 8: Details about the buying operation. Value that were transferred, destination userID, and DNA data ID
@@ -109,7 +109,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 
 
 <p align = "center">
-<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227328402-6c75279b-8cef-42f8-ad4c-cb4c0ffc60d4.png" alt="Updated list of owners" width="600"/>
+<img src="https://user-images.githubusercontent.com/28439483/227328402-6c75279b-8cef-42f8-ad4c-cb4c0ffc60d4.png" alt="Updated list of owners" width="600"/>
 </p>
 <p align = "center">
     Figure 9: Updated list of owners. Note that your userID have been included
@@ -120,13 +120,13 @@ Now, this genetic data and the associated metadata are registered on the blockch
 9. Click on "See decryption key". Since you are one of the DNA data owners, you have access to it. (Figure 10)
 
 <p align = "center">
-<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227328876-64d1a3f4-b053-437a-9dce-8899b05613b4.png" alt="DNA data decryption key" width="600"/>
+<img src="https://user-images.githubusercontent.com/28439483/227328876-64d1a3f4-b053-437a-9dce-8899b05613b4.png" alt="DNA data decryption key" width="600"/>
 </p>
 <p align = "center">
     Figure 10: DNA data decryption key
 </p>
 
-![Captura de tela 2023-03-23 135337](https://user-images.githubusercontent.com/28439483/227328876-64d1a3f4-b053-437a-9dce-8899b05613b4.png)
+
 
 
 
