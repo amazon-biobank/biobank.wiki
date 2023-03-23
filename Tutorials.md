@@ -120,11 +120,13 @@ Now, this genetic data and the associated metadata are registered on the blockch
 9. Click on "See decryption key". Since you are one of the DNA data owners, you have access to it. (Figure 10)
 
 <p align = "center">
-<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227328586-6ebde958-d505-43ea-b1a8-16fca45f7097.png" alt="DNA data decryption key" width="600"/>
+<img src="Captura de tela 2023-03-23 155854](https://user-images.githubusercontent.com/28439483/227328876-64d1a3f4-b053-437a-9dce-8899b05613b4.png" alt="DNA data decryption key" width="600"/>
 </p>
 <p align = "center">
     Figure 10: DNA data decryption key
 </p>
+
+![Captura de tela 2023-03-23 135337](https://user-images.githubusercontent.com/28439483/227328876-64d1a3f4-b053-437a-9dce-8899b05613b4.png)
 
 
 
