@@ -1,3 +1,4 @@
+
 # Contents
 * [Login](https://github.com/amazon-biobank/biobank/wiki/Tutorials/#login)
 * [Insert DNA data](https://github.com/amazon-biobank/biobank/wiki/Tutorials/#insert-dna-data)
@@ -21,8 +22,8 @@
 
 # 2 - Insert DNA data
 1. On Biobank-app homepage, click in "insert DNA", and then "Raw Data"
-2. Fill in the "name" and the "description" fields with information about the DNA data. 
-2.1 In our case, we inserted `Açaí (Euterpe oleracea)` as name, and `Collected in 26/ago/2022. Have nutritional qualities, antinflamatory and antioxidant agent` as description.
+2. Fill in the "name" and the "description" fields with information about the DNA data
+2.1 In our case, we inserted `Açaí (Euterpe oleracea)` as name, and `Collected in 26/ago/2022. Have nutritional qualities, antinflamatory and antioxidant agent` as description
 3. Get the magnet link and the decryption key in [Torrente](https://github.com/amazon-biobank/biobank/wiki/Tutorials:-Torrente), and copy+paste here
 4. Click on "add" to save the data on the blockchain
 
@@ -40,14 +41,13 @@ Now, this genetic data and the associated metadata are registered on the blockch
 <img src="https://user-images.githubusercontent.com/28439483/227292705-74f0bf34-81fd-46da-aaf9-e91b3d0120cd.png" alt="Create raw DNA data page" width="600"/>
 </p>
 <p align = "center">
-    Figure 3: Transaction details in Hyperledger Explorer. In read, there is the data written on the blockchain. 
-</p>
+    Figure 3: Transaction details in Hyperledger Explorer. The data written on the blockchain is marked in red. </p>
 
 # 3 - Insert smart contract parameters
-1. After inserting raw DNA data, click on "create smart contract", in red.
+1. After inserting raw DNA data, click on "create smart contract"
 2. Insert the selling conditions of DNA
 2.1. Those include "raw data price", "processed data price", and the payment distribution
-2.2. You can also include the royalty payment method that you accept. When buying access to your data, Buyers need to accept one of those methods.
+2.2. You can also include the royalty payment method that you accept. This will be presented to Buyers when buying access to your data. 
 3. Click in "create" to save your parameters
 
 <p align = "center">
@@ -60,7 +60,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 
 # 4 - Buy raw DNA data
 1. Login in Biobank-app (possibly using another account)
-2. Before buying the data, note that you cannot access the data encryption key. Go to "list data", select the data you want to buy, and click on "see decryption key". You must get an error message. (Figure 5)
+2. Before buying the data, we will test that you cannot access the data encryption key. Go to "list data", select the data you want to buy, and click on "see decryption key". You must get an error message. (Figure 5)
 
 <p align = "center">
 <img src="https://user-images.githubusercontent.com/28439483/227327497-e9ff7407-8ec8-44b7-adcf-90e50e27638c.png" alt="Accessing decryption key: denied" width="600"/>
@@ -71,7 +71,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 
 
 
-3. Now, let's buy the DNA data. On the home page, click on "buy data". Then, select the DNA data you want buy. (Figure 6)
+3. Now, let's buy the DNA data. On the home page, click on "buy data". Then, select the DNA data you want buy (Figure 6)
 
 <p align = "center">
 <img src="https://user-images.githubusercontent.com/28439483/227327736-67bbf297-935d-45c3-a500-05ff75a13cd2.png" alt="Create a smart contract page" width="600"/>
@@ -82,7 +82,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 
 
 4. After seeing the DNA data detail, click on "see Smart Contract"
-5. After seeing the buying conditions (including the raw data price), click in "Buy DNA". 
+5. After seeing the buying conditions (including the raw data price), click in "Buy DNA"
 6. Click "buy" on the confirmation screen. (Figure 7)
 
 <p align = "center">
@@ -94,7 +94,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 
 
 
-7. After the payment, you will see the "operation receipt", with your userID, the value in biocoins that were transferred, and the destination address. (Figure 8)
+7. After the payment, you will see the "operation receipt", which contains your userID, the value in biocoins that were transferred, and the destination address (Figure 8)
 
 <p align = "center">
 <img src="https://user-images.githubusercontent.com/28439483/227328204-bccec4bd-030b-4247-b5fb-faac5b007d90.jpg" alt="Operation receipt screen" width="600"/>
@@ -115,7 +115,7 @@ Now, this genetic data and the associated metadata are registered on the blockch
 </p>
 
 
-10. Click on "See decryption key". Since you are one of the DNA data owners, you can access it now. (Figure 10)
+10. Click on "See decryption key". Since you are now one of the DNA data owners, you have received access to it. (Figure 10)
 
 <p align = "center">
 <img src="https://user-images.githubusercontent.com/28439483/227333119-648aeab7-5a15-4a2c-ad40-8e794ae5a475.png" alt="DNA data decryption key" width="600"/>
@@ -134,8 +134,8 @@ You will use this decryption key to decrypt the DNA data in [Torrente applicatio
 2. On home page, click on "process DNA"
 3. Choose the DNA data to process. Click on the "process icon"
 4. After seeing the DNA data, click on next
-5. After seeing the smart contract details (including the payment distribution reserved to Processors), click in "Process" to create a process request
-6. The process request is stored in the blockchain and is a declaration that you intend to work on this specific raw DNA data (Figure 11)
+5. After seeing the smart contract details (including the payment distribution reserved to Processors), click in "Process"
+6. A process request will be created. This is a declaration that you intend to work on this specific raw DNA data (Figure 11)
 
 <p align = "center">
 <img src="https://user-images.githubusercontent.com/28439483/227360691-422ebfac-e3f7-409b-bd2d-cc93682c84d8.jpg" alt="Process request details" width="600"/>
@@ -146,7 +146,7 @@ You will use this decryption key to decrypt the DNA data in [Torrente applicatio
 
 
 
-DNA data processing is out of the scope of this work. Interested users may employ third-party tools(e.g., [nanopore](https://nanoporetech.com/)) to do this. We will now describe how to insert the processing results
+DNA data processing is out of the scope of this work. To do this, interested users may employ third-party tools (e.g., [nanopore](https://nanoporetech.com/)). We will now describe how to insert the processing results
 
 7. On the "processing request details", click on "insert processed DNA".
 8. Insert details about the processed data on the form. DNA magnet link and the secret key can be obtained through [Torrente](torrente-tutorial) (Figure 12)
@@ -172,8 +172,8 @@ DNA data processing is out of the scope of this work. Interested users may emplo
 
 
 
-10. Click on endorse DNA. This operation submits this "processed data" to be accepted as the "official processed data". As a result, the Processor receives the payment share as described in "payment distribution". If another "processed data" is already accepted as "official", this endorsement will fail. 
-11. If the endorsement is approved, your data will be included as "official". Note the "accepted processed data" field, with the processed data ID and other details.
+10. Click on endorse DNA. This operation submits this "processed data" to be accepted as the "official processed data". As a result, whenever this genetic data is bought, the Processor receives the payment share as described in "payment distribution". If another "processed data" is already accepted as "official", this endorsement will fail. 
+11. If the endorsement is approved, your data will be included as "official". Note the "accepted processed data" field, which contains the processed data ID and other details.
 
 <p align = "center">
 <img src="https://user-images.githubusercontent.com/28439483/227361430-16a07c98-f399-42d6-9552-5e4fff11a880.jpg" alt="DNA data decryption key" width="600"/>
@@ -181,8 +181,6 @@ DNA data processing is out of the scope of this work. Interested users may emplo
 <p align = "center">
     Figure 14: Smart contract details, updated with the "accepted processed data"
 </p>
-
-
 
 
 
