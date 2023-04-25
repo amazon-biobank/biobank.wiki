@@ -1,3 +1,0 @@
-More explanation about the system is available in following materials
-
-* KIMURA, Leonardo T.; ANDRADE, Ewerton R.; CARVALHO, Tereza C.; SIMPLÍCIO JUNIOR, Marcos A.. Amazon Biobank - A community-based genetic database. In: SALÃO DE FERRAMENTAS - SIMPÓSIO BRASILEIRO DE SEGURANÇA DA INFORMAÇÃO E DE SISTEMAS COMPUTACIONAIS (SBSEG), 21. , 2021, Evento Online. Anais [...]. Porto Alegre: Sociedade Brasileira de Computação, 2021 . p. 74-81. DOI: https://doi.org/10.5753/sbseg_estendido.2021.17342.
