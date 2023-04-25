@@ -19,7 +19,10 @@ git clone https://github.com/amazon-biobank/biobank.git
 cd biobank
 ./configure-first-use.sh
 ```
-5. Create a mysql database called `keyguard`. Update mysql configurations on `keyguard/.env` file
+5. Configure MySQL service
+   * Create a mysql database called `keyguard`. 
+   * Create a user called `keyguard`. Give the permissions over `keyguard` database.
+   * Update mysql configurations on `keyguard/.env` file
 6. Run the script to deploy blockchain, keyguard, and other services
 ```
 cd blockchain/test-network/
