@@ -24,7 +24,7 @@ cd biobank
    * Create a mysql database called `keyguard`. 
    * Create a user called `keyguard`. Give the permissions over `keyguard` database.
    * Update mysql configurations on `keyguard/.env` file
-6. Run the script to deploy blockchain, keyguard, and other services
+6. Run the script to deploy blockchain, keyguard, and other services. It takes a few minutes
 ```
 cd blockchain/test-network/
 ./start-production-fabric.sh
