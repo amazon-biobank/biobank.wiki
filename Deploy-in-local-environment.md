@@ -1,0 +1,32 @@
+1. Install the [prerequisites](https://hyperledger-fabric.readthedocs.io/en/release-2.3/prereqs.html)
+    * git, curl, docker, docker-compose, jq
+    * npm and node 14
+    * mysql
+    
+2. Install Hyperledger Fabric Binaries
+```
+curl -sSLO https://raw.githubusercontent.com/hyperledger/fabric/main/scripts/install-fabric.sh && chmod +x install-fabric.sh
+ ./install-fabric.sh --fabric-version 2.3.2 binary
+```
+3. Clone Amazon Biobank repositories
+```
+git clone https://github.com/amazon-biobank/keyguard.git
+git clone https://github.com/amazon-biobank/biobank.git
+```
+4. Run the script for the first setup
+```
+cd biobank
+./configure-first-use.sh
+```
+5. Create a mysql database called `keyguard`. Update mysql configurations on `keyguard/.env` file
+6. Run the script to deploy blockchain, keyguard, and other services
+```
+cd blockchain/test-network/
+./start-production-fabric.sh
+```
+7. Run the biobank-interface
+```
+cd ../../application
+node index.js
+```
+8. Access `http://127.0.0.1:3000` in your browser. You can use `biobank/e-admin.id` credential for login. The password is `amazonbiobank`
