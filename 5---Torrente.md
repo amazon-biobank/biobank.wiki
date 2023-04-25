@@ -1,1 +1,0 @@
-This biobank application works side by side with [Torrente](https://github.com/amazon-biobank/Torrente), for P2P data sharing.
