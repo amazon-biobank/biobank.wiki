@@ -1,7 +1,8 @@
 # How to deploy Amazon Biobank in your local environment (linux)
 1. Install the [prerequisites](https://hyperledger-fabric.readthedocs.io/en/release-2.3/prereqs.html)
     * git, curl, jq
-    * docker, docker-compose (add your user to the Docker group)
+    * docker (24.0.5), docker-compose (1.25.0)
+        - add your user to the Docker group
     * npm and node 14
     * mysql
     
